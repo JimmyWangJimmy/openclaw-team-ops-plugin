@@ -1,0 +1,5 @@
+[09:00] Alice: We agreed to ship the onboarding checklist this Friday.
+[09:02] Bob: I'm blocked on the analytics event names until product confirms them.
+[09:04] Cara: I'll update the launch doc by tomorrow and send it for review.
+[09:06] Alice: Can Bob own the final event mapping after product replies?
+[09:08] Bob: Yes, I will finalize the mapping by Friday.

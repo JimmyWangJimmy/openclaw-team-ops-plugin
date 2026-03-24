@@ -1,0 +1,50 @@
+{
+  "id": "team-ops",
+  "name": "Team Ops",
+  "description": "Turns chat transcripts into decision summaries, action items, blockers, and ready-to-send status updates.",
+  "version": "0.1.0",
+  "skills": [
+    "skills/team-ops"
+  ],
+  "uiHints": {
+    "defaultAudience": {
+      "label": "Default audience",
+      "help": "Who the digest is usually written for.",
+      "placeholder": "team"
+    },
+    "defaultMaxItems": {
+      "label": "Default max items",
+      "advanced": true
+    },
+    "defaultTimezone": {
+      "label": "Default timezone",
+      "advanced": true,
+      "placeholder": "Asia/Shanghai"
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "defaultAudience": {
+        "type": "string",
+        "enum": [
+          "team",
+          "exec",
+          "pm"
+        ]
+      },
+      "defaultMaxItems": {
+        "type": "integer",
+        "minimum": 3,
+        "maximum": 12
+      },
+      "defaultTimezone": {
+        "type": "string"
+      }
+    }
+  }
+}

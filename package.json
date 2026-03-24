@@ -1,0 +1,46 @@
+{
+  "name": "team-ops",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin for turning noisy chats into crisp team digests, action items, and status updates.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Codex",
+  "main": "./src/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openclaw/openclaw.git",
+    "directory": "community-plugins/openclaw-team-ops-plugin"
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "team-ops",
+    "meeting-notes",
+    "digest",
+    "action-items"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "skills",
+    "README.md",
+    "openclaw.plugin.json",
+    "LICENSE",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint:quick": "node --check src/index.js && node --check src/digest.js && node --check src/markdown.js",
+    "prepublishOnly": "npm test && npm run lint:quick"
+  },
+  "openclaw": {
+    "extensions": [
+      "./src/index.js"
+    ]
+  }
+}
