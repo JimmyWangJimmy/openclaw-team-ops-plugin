@@ -1,6 +1,6 @@
 {
   "name": "team-ops",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenClaw plugin for turning noisy chats into crisp team digests, action items, and status updates.",
   "type": "module",
   "license": "MIT",
@@ -8,8 +8,7 @@
   "main": "./src/index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/openclaw/openclaw.git",
-    "directory": "community-plugins/openclaw-team-ops-plugin"
+    "url": "git+https://github.com/JimmyWangJimmy/openclaw-team-ops-plugin.git"
   },
   "keywords": [
     "openclaw",

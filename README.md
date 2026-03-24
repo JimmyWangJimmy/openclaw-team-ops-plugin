@@ -24,7 +24,7 @@ That makes it easy to demo, easy to adopt, and useful even before deeper integra
 openclaw plugins install /absolute/path/to/plugins/openclaw-team-ops
 ```
 
-For npm publishing later:
+From npm:
 
 ```bash
 openclaw plugins install npm:team-ops
@@ -87,10 +87,6 @@ npm publish --dry-run
 
 ## Publishing notes
 
-This folder is ready to publish as a standalone package, but final marketplace listing still requires:
+This package is now published to npm and submitted to the OpenClaw community listing PR flow.
 
-- an npm account with publish rights for the final package name
-- a public GitHub repository for source and issues
-- submission of the required plugin metadata to the OpenClaw community listing
-
-See [PUBLISHING.md](/Users/jimmy/Github/OpenClawSkill/plugins/openclaw-team-ops/PUBLISHING.md) for the exact checklist.
+See [PUBLISHING.md](/Users/jimmy/Github/OpenClawSkill/plugins/openclaw-team-ops/PUBLISHING.md) for the full checklist and release process.
