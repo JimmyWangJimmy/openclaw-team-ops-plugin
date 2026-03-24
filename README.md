@@ -1,22 +1,29 @@
 # Team Ops Plugin for OpenClaw
 
-`Team Ops` is an OpenClaw plugin aimed at a simple, high-frequency use case: turning noisy chats into clean execution artifacts.
+`Team Ops` is an OpenClaw plugin that turns messy working conversations into clear execution outputs.
 
-It ships with:
+It is built for high-frequency team workflows:
 
-- `team_ops_digest`: an agent tool that converts transcripts into a digest with summary bullets, decisions, action items, blockers, open questions, and ready-to-send updates
-- `team-ops-digest`: a CLI command for generating the same digest from a local text file
+- chat thread to status update
+- meeting transcript to action register
+- incident room to executive brief
+- planning notes to PM digest
+
+The plugin ships with:
+
+- `team_ops_digest`: an agent tool that extracts summary bullets, decisions, action items, blockers, risks, open questions, and ready-to-send updates
+- `team-ops-digest`: a CLI command that generates the same digest from a local text file
 
 ## Why this plugin
 
-Most plugin ecosystems fill up with connectors first. This plugin instead focuses on a visible workflow outcome:
+Many plugin ecosystems start with connectors. `Team Ops` starts with an outcome people can immediately feel:
 
-- Slack or Teams thread to status update
-- Meeting transcript to action register
-- Incident chat to exec brief
-- Planning notes to PM digest
+- less manual note cleanup
+- faster follow-through after meetings
+- clearer reporting for leads and execs
+- a useful artifact even without deep third-party integrations
 
-That makes it easy to demo, easy to adopt, and useful even before deeper integrations exist.
+That makes it easy to demo, easy to adopt, and easy to judge.
 
 ## Install
 
@@ -28,6 +35,20 @@ From npm:
 
 ```bash
 openclaw plugins install npm:team-ops
+```
+
+Then enable it in your OpenClaw config if needed:
+
+```json
+{
+  "plugins": {
+    "entries": {
+      "team-ops": {
+        "enabled": true
+      }
+    }
+  }
+}
 ```
 
 ## Tool usage
@@ -47,6 +68,19 @@ Example prompt:
 ```text
 Use team_ops_digest on this transcript and give me the markdown output for execs.
 ```
+
+## Output shape
+
+The markdown output is designed to be paste-ready. It can include:
+
+- summary
+- decisions
+- action items with owners when detectable
+- blockers and risks
+- open questions
+- timeline
+- status update
+- exec brief
 
 ## CLI usage
 
@@ -84,6 +118,8 @@ npm test
 npm run lint:quick
 npm publish --dry-run
 ```
+
+The plugin has also been exercised inside a live OpenClaw install by loading the plugin, allowing the tool, and executing a real `team_ops_digest` tool call against a sample transcript.
 
 ## Publishing notes
 
